@@ -1,7 +1,3 @@
-import newtonLogo from "../assets/images/newton-street-logo.png";
-import heroVehicle from "../assets/images/hero-patrol-vehicle.png";
-import heroSecond from "../assets/images/2.png";
-import heroThird from "../assets/images/3.png";
 import medalImageUrls from "../medal.txt?raw";
 
 export type LinkItem = {
@@ -265,7 +261,7 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
   site: {
     brandName: "LAPD Newton Street",
     brandSubtitle: "Los Angeles Polis Departmanı",
-    logoUrl: newtonLogo,
+    logoUrl: "/assets/images/newton-street-logo.png",
     navigation: [
       { route: "/", label: "Ana Sayfa", href: "#/" },
       { route: "/hakkimizda", label: "Hakkımızda", href: "#/hakkimizda" },
@@ -327,7 +323,11 @@ export const DEFAULT_SITE_CONTENT: SiteContent = {
       secondaryLabel: "Personellerimiz",
       secondaryHref: "#/personel",
       emblemUrl: "https://upload.wikimedia.org/wikipedia/commons/a/aa/Seal_of_the_Los_Angeles_Police_Department.png",
-      slides: [heroVehicle, heroSecond, heroThird],
+      slides: [
+        "/assets/images/hero-patrol-vehicle.png",
+        "/assets/images/2.png",
+        "/assets/images/3.png"
+      ],
       stats: [
         { value: "7/24", label: "Şehir genelinde aktif görev" },
         { value: "06", label: "Uzman operasyon birimi" },
