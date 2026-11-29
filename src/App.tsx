@@ -138,6 +138,13 @@ function SiteFooter({ content, isAuthorizedAdmin }: { content: SiteContent; isAu
         <a href={footer.closingLinkHref}>{footer.closingLinkLabel}</a>
         {isAuthorizedAdmin && <a href="#/admin">{footer.adminLinkLabel}</a>}
       </div>
+      <div className="wrap footer-disclaimer" role="note">
+        <span aria-hidden="true">⚠️</span>
+        <p>
+          Bu site, gerçek Los Angeles Polis Departmanı (LAPD) ile hiçbir resmî bağlantı taşımamaktadır.
+          Tamamen Roblox rol yapma topluluğu tarafından oluşturulmuş hayalî bir platformdur.
+        </p>
+      </div>
     </footer>
   );
 }
@@ -1068,6 +1075,7 @@ export default function App() {
   const saveRevision = useRef(0);
   const authUserId = useRef<string | null>(null);
   const Page = pages[route] ?? HomePage;
+  const isZoomedPublicPage = route === "/basvuru" || route === "/personel";
 
   const refreshUserDirectory = useCallback(async () => {
     if (!isSupabaseConfigured || !isAuthorizedAdmin) {
@@ -1491,16 +1499,20 @@ export default function App() {
     return (
       <>
         <SiteHeader route={route} content={content} isAuthorizedAdmin={isAuthorizedAdmin} />
-        <PersonnelPortalPage route={route} session={authSession} />
+        <div className="page-content-zoomed">
+          <PersonnelPortalPage route={route} session={authSession} />
+        </div>
       </>
     );
   }
 
   return (
-    <>
+    <div className={`site-shell${isZoomedPublicPage ? " site-shell-zoomed" : ""}`}>
       <SiteHeader route={route} content={content} isAuthorizedAdmin={isAuthorizedAdmin} />
-      <Page content={content} />
+      <div className={isZoomedPublicPage ? "page-content-zoomed" : undefined}>
+        <Page content={content} />
+      </div>
       <SiteFooter content={content} isAuthorizedAdmin={isAuthorizedAdmin} />
-    </>
+    </div>
   );
 }
