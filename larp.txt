@@ -1,0 +1,198 @@
+## LOS ANGELES POLICE DEPARTMENT
+### INVESTIGATIVE REPORT
+***(Soruşturma Raporu)***
+Sayfa _____ 1/1 _____     Tarih 28/04/26
+UCR KODU: ☐ (Olay Türü)
+**RAPORU HAZIRLAYAN:** *_____________________*
+
+### CASE SCREENING FACTOR(S)
+**(Vaka Eleme Faktörleri)**
+
+ ☐ Şüpheli / Araç Görülmedi
+ ☐ Parmak İzi veya Diğer Delil Bulunamadı
+ ☐ Suç Modu Belirgin Değil
+ ☐ Maddi Zarar 5.000 Doların Altında
+ ☐ Mağdura Ciddi Yaralanma Yok
+ ☐ Sadece Bir Mağdur Var
+
+### VICTIM (Mağdur)
+
+**SOYADI, ADI, İKİNCİ ADI:** **
+**CİNSİYET:** 
+**BOY:** 
+**KİLO:** 
+**IRK:**
+**ADRES:**
+**TELEFON:**
+**E-POSTA ADRESİ:**
+**CEP TELEFONU:**
+**MESLEK:**
+
+**PREMISES (Olayın Gerçekleştiği Yer):**
+**YÖNTEM:**
+**KULLANILAN ARAÇ / ALETLER:**
+**OLAY YERİ:**
+**OLAY TARİHİ VE SAATİ:**
+**POLİSE BİLDİRİLME TARİHİ VE SAATİ:**
+
+### ÇALINAN / KAYBOLAN / HASAR GÖREN MALLARIN TÜRÜ DEĞER ($)
+**ÇALINAN/KAYBOLAN:**
+**GERİ ALINAN:**
+**TAHMİNİ HASAR (Yangın/Vandalizm):**
+
+**MAĞDURUN ARACI (Eğer varsa; Yıl, Marka, Tip, Renk, Plaka No.):**
+**BİLDİRİLEN KİŞİLER (Kişi ve Birim):**
+**BAĞLANTILI RAPORLAR (Tür ve DR No):**
+
+### RAPORU DÜZENLEYEN PERSONEL
+
+ISIM, SOYADI: 
+SİCİL NO: 
+BİRİM / DETAY: 
+RAPORU DOLDURAN KİŞİ: 
+İMZA:
+-
+## LOS ANGELES POLICE DEPARTMENT
+### TRAFFIC COLLISION REPORT (Trafik Kazası Raporu)
+**Page** ___ of __1/1_     **Date of Report** ___29/04/2026___
+**DR NO.:**   472953
+
+### KAZA BİLGİLERİ
+**KAZA TAİHİ VE SAATİ:**
+**KAZA OLAY YERİ:**
+**BİRİM / BÖLGE:**
+**HAVA ŞARTLARI:**
+**IŞIKLANDIRMA DURUMU:**
+**YOL ŞARTLARI:**
+**HIZ LİMİTİ:**  *(MPH)*
+
+### TYPE OF COLLISION:
+☐ **Property Damage Only** (Sadece Maddi Hasar)
+☐ **Injury** (Yaralanma)
+☐ **Ex** (Ölüm)
+☐ **Hit & Run** (Vurup Kaçma)
+
+### ARAÇ 1
+**SÜRÜCÜ ADI:**
+**EHLİYET NO.:**
+**EYALET:**
+**ADRES:**
+**ARAÇ YILI / MARKASI / MODELİ:**
+**PLAKA BİLGİSİ:**
+**ARAÇ RENGİ:**
+**ARAÇ SAHİBİ (farklı ise):**
+
+### YARALANMALAR (Araç 1):
+☐ N/a
+☐ Sadece Ağrı Şikayeti
+☐ Hafif Yaralanma
+☐ Ciddi Yaralanma
+☐ Ex
+
+### ARAÇ 2
+**SÜRÜCÜ ADI:**
+**EHLİYET NO.:**
+**EYALET:**
+**ADRES:**
+**ARAÇ YILI / MARKASI / MODELİ:**
+**PLAKA BİLGİSİ:**
+**ARAÇ RENGİ:**
+**ARAÇ SAHİBİ (farklı ise):**
+
+### YARALANMALAR (Araç 2):
+☐ N/a
+☐ Sadece Ağrı Şikayeti
+☐ Hafif Yaralanma
+☐ Ciddi Yaralanma
+☐ Ex
+
+### DİĞER ARAÇLAR / YAYALAR / BİSİKLETLİLER
+*( varsa doldurun )*
+
+### KAZA NEDENİ VE AÇIKLAMA
+**BİRİNCİL KAZA SEBEBİ:**
+
+**OLAY AÇIKLAMASI:**
+
+### DİĞER BİLGİLER
+MAĞDUR:
+İsim & Telefon: 
+KANIT / FOTOĞRAF ALINDI: ☐ Evet ☐ Hayır
+
+### RAPORU DOLDURAN MEMUR
+SOYADI, ADI, İKİNCİ ADI::
+ROZET NO.:
+BİRİM/BÖLGE:
+İMZA:
+TARİH:
+-
+## LOS ANGELES POLICE DEPARTMENT
+### ARREST REPORT (Tutuklama Raporu)
+**Page** _____ of  1/1_____        **Date** ___29/04/2026___
+**DR NO. ***____272468____*
+*TYPE OF REPORT: ☐ Felony Arrest ☐ Misdemeanor Arrest ☐ Other __________________*
+
+### ARRESTEE (TUTUKLU) BİLGİLERİ
+**SOYADI, ADI, İKİNCİ ADI:**
+**YAŞ:**
+**CİNSİYET:**
+**BOY:**
+**KİLO:**
+**IRK:**
+**ADRES:**
+**TELEFON:**
+**E-POSTA ADRESi:**
+**CEP NO:**
+**MESLEK:**
+
+### ARREST INFORMATION (TUTUKLAMA BİLGİLERİ)
+**TUTUKLAMA TARİHİ VE SAATİ:**
+**TUTUKLAMA BÖLGESİ:**
+**DIVISION / UNIT:**
+**TUTUKLAMA YAPAN MEMUR(LAR):**
+
+**CEZALAR VE SUÇLAMALAR:**
+
+**TUTUKLAMA SEBEBİ:**
+
+**PROBABLE CAUSE (TUTUKLAMA SEBEBİ):**
+
+### ARRESTEE’S RIGHTS / SUÇLU HAKLARI:
+☐ Miranda hakları okundu ve anlaşıldı
+☐ Waiver imzalandı ☐ İfade verdi ☐ İfade vermedi
+### ŞÜPHELİDEN ALINAN ÖZEL EŞYALAR:
+☐ N/a   ☐ Property taken 
+### YARALANMALAR / MEDİKAL SORUNLAR:
+☐ Yaralanma yok ☐ Suçlu yaralandı   ☐ Memur yaralandı
+
+**TRANSFER / İŞLEM:** ☐ MDC'ye sevk   ☐ Nezarethanede   ☐ Serbest bırakıldı   ☐ Diğer
+**İşlemi Yapan Memur:**
+**Saat:** 
+
+### Raporlayan Memur(lar)
+**SOYADI, ADI, İKİNCİ ADI::**
+**ROZET NO.:**
+**BİRİM/BÖLGE:**
+**İMZA:**
+**TARİH:**
+-
+Olay Raporu
+Giren Personel:
+Kategori: 
+Başlangıç:
+Tamamlanma:
+Rapor No: 
+Olay tarihi / saati
+
+Olay yeri
+
+Olay türü
+
+Olay özeti / narrative
+
+İlgili şahıslar
+
+Tanıklar
+
+Deliller
+-
